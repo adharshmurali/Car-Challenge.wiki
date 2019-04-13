@@ -2,20 +2,11 @@
 ## Team: CAR
 
 ## Introduction:
-       The Traditional Information Retrieval system aims to answer the question with a varied and multifaceted question with a multitude of lookup answering the question most relevant to the query. The CAR System aims to provide a more precise answer to an open-ended question looking up across the Wikipedia corpus. For example, a person querying about the Lifecycle of the Caterpillar the user would expect to read about the article describing the birth, maturity and the death of the creature the system aims to provide the user more precise answers to the user query. 
-       In the system, we have implemented a Complex Question Answering system in a two-step ranking Learning to Rank approach. We have measured the relevance of the article with respect to the query using the BM25 algorithm tuned with their parameters. The results of the BM25 are re-ranked using the BERT based sentence classification model to improve the relevance of the results to the query.
+      The traditional Information Retrieval Engine answers a varied and Multifaceted question with entity lookup ranked based on the entity similarity to the query. The Complex Answer Retrieval aims at answering the open-ended question with more precise and well-framed answers. For example the query about the animal Elephant the user might be interested in studying the life cycle of the animal to which CAR system would retrieve a paragraph summarizing the history of the Elephant, the birth and the maturation process, and the death of the elephants. We have developed a Complex Question Answering system in a two-step Learning to Rank approach leveraging the benefits of Neural IR system. The Initial Ranker was built using a BM25 based similarity with tuned parameters which was used in training the Neural IR ranker to improve the retrieval performance of the system.
 
 Methods:
+       Neural IR track has gained new traction in the field of Information Retrieval. The Neural Networks are undoubtedly the state of the art Machine Learning mechanisms of recent times. The key advantages of the neural network are its ability to extract the features from the large sized raw input, for instance, the neural network can extract the saliency and the term frequency features from the input which can be used to better improve the performance of the model. 
+     We developed our system using a Pre-trined Multilayer Birdirection transformer encoder-decoder architecture to use the context-aware feature of data in re-ranking the retrieved results. To the existent model architecture, we added a dense layer with softmax activation to build a sentence classification task. The model was trained on the retrieved results from the BM25 which was annotated against the gold standard released for the TREC-2017 CAR challenge. The data for the system was retrieved from the TREC CAR challenge which was a dump of Wikipedia articles. The model showed better performance when benchmarked against the results of TREC 2017 challenge winners.
 
-
-       Neural IR retrieval is gaining new traction in the domain of Information Retrieval. The Neural IR re-ranker builds on top of the State of the art Neural Network model to model the context of the Paragraph to improve retrieval performance. The Wikipedia articles snapshots till the month of "July,2017 to be modified" was used in building the Information Retrieval engine. The Lucene, a Java-based toolkit was used in building the index.
-
-### Indexing using Lucene:
-
-### Initial Ranker using BM25: 
-
-### Neural IR ranking based on BERT:
-
-### Conclusion
 
       
