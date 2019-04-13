@@ -1,0 +1,1 @@
+Write about the folder explaining the Index of the Lucene
