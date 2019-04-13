@@ -1,10 +1,10 @@
 # The BERT based Question Answering System
 ## Team: CAR
-Introduction:
+## Introduction:
 ***
 The traditional Information Retrieval Engine answers a varied and Multifaceted question with entity lookup ranked based on the entity similarity to the query. The Complex Answer Retrieval aims at answering the open-ended question with more precise and well-framed answers. For example the query about the animal Elephant the user might be interested in studying the life cycle of the animal to which CAR system would retrieve a paragraph summarizing the history of the Elephant, the birth and the maturation process, and the death of the elephants. We have developed a Complex Question Answering system in a two-step Learning to Rank approach leveraging the benefits of Neural IR system. The Initial Ranker was built using a BM25 based similarity with tuned parameters which was used in training the Neural IR ranker to improve the retrieval performance of the system.
 
-Methods:
+## Methods:
 
 ***
 
